@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Aditya Roshan — B.E. CSE student at Sai Vidya Institute of Technology, Bengaluru.">
+  <title>Resume | Aditya Roshan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">AR</span>
+        <span>Aditya Roshan</span>
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="primary-nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+        </ul>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Dark</span>
+        </button>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav-links">
+          Menu
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="page-toolbar no-print">
+      <span class="page-toolbar-title">resume.html &middot; Curriculum Vitae</span>
+      <div class="toolbar-actions">
+        <a href="biodata.html" class="btn btn-secondary btn-sm">Open Bio-Data</a>
+        <button type="button" class="btn btn-primary btn-sm js-print-btn">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <article class="doc-sheet fade-section">
+      <header class="doc-header">
+        <div>
+          <h1 class="doc-name">Aditya Roshan</h1>
+          <p class="doc-role">B.E. Computer Science &amp; Engineering (5th Sem, VTU 2022 Scheme)</p>
+          <p class="doc-role">USN: [YOUR_USN]</p>
+        </div>
+        <div class="doc-contact">
+          <span><a href="mailto:adityaroshan08062005@gmail.com">adityaroshan08062005@gmail.com</a></span>
+          <span>Phone: +91 7739989311</span>
+          <span>
+            <a href="https://github.com/aditya-roshan08" target="_blank" rel="noopener noreferrer">github.com/aditya-roshan08</a>
+            &middot;
+            <a href="https://leetcode.com/u/HkGgKImDno/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+          </span>
+          <span>SVIT Boys Hostel, Rajanukunte, Bengaluru – 560119</span>
+        </div>
+      </header>
+
+      <section class="doc-section" aria-labelledby="objective-heading">
+        <h2 id="objective-heading" class="section-heading">Career Objective</h2>
+        <p>
+          Detail-oriented Computer Science and Engineering undergraduate seeking software development opportunities
+          where I can apply strong fundamentals in C++, Python, database management, and modern web technologies
+          to build reliable, user-focused applications while continuously expanding my engineering skills.
+        </p>
+      </section>
+
+      <section class="doc-section" aria-labelledby="education-heading">
+        <h2 id="education-heading" class="section-heading">Education</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">Institution</th>
+                <th scope="col">Board / University</th>
+                <th scope="col">Status / Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>B.E. in Computer Science &amp; Engineering</strong></td>
+                <td>Sai Vidya Institute of Technology, Bengaluru</td>
+                <td>VTU (2022 Scheme)</td>
+                <td>5th Sem &middot; CGPA: 7.4</td>
+              </tr>
+              <tr>
+                <td><strong>Class XII (PUC / Senior Secondary)</strong></td>
+                <td>St Augustine's School</td>
+                <td>ICSE [2023]</td>
+                <td>74%</td>
+              </tr>
+              <tr>
+                <td><strong>Class X (SSLC / Secondary)</strong></td>
+                <td>Saptashri Gyanpeeth</td>
+                <td>ICSE [2021]</td>
+                <td>78%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="doc-section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="section-heading">Technical Skills</h2>
+
+        <div class="filter-bar no-print" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="languages" aria-pressed="false">Languages</button>
+          <button type="button" class="filter-btn" data-filter="web-db" aria-pressed="false">Web &amp; DB</button>
+          <button type="button" class="filter-btn" data-filter="ai-tools" aria-pressed="false">AI &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <div class="skill-chip" data-category="languages">
+            <span class="skill-name">C++</span>
+            <span class="skill-cat">Languages</span>
+          </div>
+          <div class="skill-chip" data-category="languages">
+            <span class="skill-name">Python</span>
+            <span class="skill-cat">Languages</span>
+          </div>
+          <div class="skill-chip" data-category="languages">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-cat">Languages</span>
+          </div>
+          <div class="skill-chip" data-category="web-db">
+            <span class="skill-name">HTML5</span>
+            <span class="skill-cat">Web &amp; DB</span>
+          </div>
+          <div class="skill-chip" data-category="web-db">
+            <span class="skill-name">CSS3</span>
+            <span class="skill-cat">Web &amp; DB</span>
+          </div>
+          <div class="skill-chip" data-category="web-db">
+            <span class="skill-name">jQuery 4.1</span>
+            <span class="skill-cat">Web &amp; DB</span>
+          </div>
+          <div class="skill-chip" data-category="web-db">
+            <span class="skill-name">FastAPI</span>
+            <span class="skill-cat">Web &amp; DB</span>
+          </div>
+          <div class="skill-chip" data-category="web-db">
+            <span class="skill-name">DBMS / SQL</span>
+            <span class="skill-cat">Web &amp; DB</span>
+          </div>
+          <div class="skill-chip" data-category="ai-tools">
+            <span class="skill-name">Streamlit</span>
+            <span class="skill-cat">AI &amp; Tools</span>
+          </div>
+          <div class="skill-chip" data-category="ai-tools">
+            <span class="skill-name">ChromaDB</span>
+            <span class="skill-cat">AI &amp; Tools</span>
+          </div>
+          <div class="skill-chip" data-category="ai-tools">
+            <span class="skill-name">Playwright</span>
+            <span class="skill-cat">AI &amp; Tools</span>
+          </div>
+          <div class="skill-chip" data-category="ai-tools">
+            <span class="skill-name">Ollama</span>
+            <span class="skill-cat">AI &amp; Tools</span>
+          </div>
+        </div>
+
+        <p id="skill-count-note" class="skill-count-note no-print" aria-live="polite"></p>
+      </section>
+
+      <section class="doc-section" id="internship" aria-labelledby="internship-heading">
+        <h2 id="internship-heading" class="section-heading">Internship Experience</h2>
+        <div class="entry-list">
+          <div class="entry-item">
+            <div class="entry-header">
+              <div>
+                <h3 class="entry-title">C++ Programming Intern</h3>
+                <p class="entry-subtitle">Thiranex Edutech LLP</p>
+              </div>
+              <span class="entry-tag">Internship</span>
+            </div>
+            <ul class="entry-bullets">
+              <li>Designed and built a console-based Student Management System using C++ with object-oriented principles.</li>
+              <li>Implemented persistent file storage to reliably save, update, query, and retrieve student records across sessions.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="section-heading">Academic &amp; Personal Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3 class="entry-title">StudyMate</h3>
+            <span class="project-stack">Streamlit &middot; ChromaDB &middot; Python</span>
+            <p class="project-desc">
+              Local document Q&amp;A application combining Streamlit for an interactive interface with ChromaDB vector
+              retrieval for fast, grounded answers over study materials.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3 class="entry-title">FOL Backward Chaining Proof-Tree Visualizer</h3>
+            <span class="project-stack">Python &middot; Streamlit &middot; First-Order Logic</span>
+            <p class="project-desc">
+              Interactive inference tool that executes backward chaining over First-Order Logic rules and renders
+              step-by-step proof trees for clear inspection.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3 class="entry-title">BENNIE</h3>
+            <span class="project-stack">FastAPI &middot; Playwright &middot; Ollama</span>
+            <p class="project-desc">
+              On-device visual perception browser agent powered by FastAPI orchestration, Playwright automation,
+              and local LLM inference through Ollama.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3 class="entry-title">MockPulse</h3>
+            <span class="project-stack">API Client &middot; Dynamic Mock Server</span>
+            <p class="project-desc">
+              Developer utility for testing HTTP endpoints and spinning up configurable dynamic mock API responses
+              to streamline frontend and backend integration.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="doc-section" aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading" class="section-heading">Certifications &amp; Activities</h2>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <h3>SWAYAM-NPTEL DBMS</h3>
+            <p>Certified by IIT Madras in Database Management Systems.</p>
+          </div>
+          <div class="cert-card">
+            <h3>Design Thinking</h3>
+            <p>Completed certification via Infosys Springboard.</p>
+          </div>
+          <div class="cert-card">
+            <h3>Cryptohunt Coordinator</h3>
+            <p>Campus Event Coordinator for the Cryptohunt technical event.</p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <span>&copy; <span id="current-year">2026</span> Aditya Roshan</span>
+      <span>VTU Web Technology Lab (BCSL504)</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
